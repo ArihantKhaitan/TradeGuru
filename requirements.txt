@@ -1,0 +1,26 @@
+# Core
+anthropic>=0.40.0
+growwapi>=1.0.0
+python-dotenv>=1.0.0
+
+# Data & Analysis
+pandas>=2.2.0
+numpy>=1.26.0
+ta>=0.11.0           # Technical analysis indicators (ta-lib alternative, pure python)
+requests>=2.31.0
+
+# Scheduling
+schedule>=1.2.0
+pytz>=2024.1
+
+# Authentication
+pyotp>=2.9.0
+
+# Alerts
+python-telegram-bot>=21.0
+
+# Logging
+rich>=13.7.0         # Pretty console output
+
+# Backtesting
+matplotlib>=3.8.0

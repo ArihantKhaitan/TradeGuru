@@ -1,0 +1,24 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Data (contains portfolio state and trade logs)
+data/portfolio.json
+data/trades.json
+data/daily_state.json
+data/agent.log
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Stray directories from Windows brace expansion
+{broker,analysis,risk,alerts,data,strategies,backtest}/
+{strategies,backtest,data}/
